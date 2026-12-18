@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNG to Text Converter - Extract Text from PNG Online Free | PixText</title>
+<meta name="description" content="Free PNG to text converter. Extract text from PNG images and screenshots online with OCR, including transparent PNGs. Paste with Ctrl+V, no sign-up.">
+<link rel="canonical" href="https://shaiz74930.github.io/png-to-text/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="PNG to Text Converter - Extract Text from PNG Online Free | PixText">
+<meta property="og:description" content="Free PNG to text converter. Extract text from PNG images and screenshots online with OCR, including transparent PNGs. Paste with Ctrl+V, no sign-up.">
+<meta property="og:url" content="https://shaiz74930.github.io/png-to-text/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "PNG to Text Converter",
+   "url": "https://shaiz74930.github.io/png-to-text/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free PNG to text converter. Extract text from PNG images and screenshots online with OCR, including transparent PNGs. Paste with Ctrl+V, no sign-up."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shaiz74930.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PNG to Text",
+     "item": "https://shaiz74930.github.io/png-to-text/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I extract text from a PNG image?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Drag your PNG file into the box above, browse for it, or paste a screenshot with Ctrl+V. Choose the language, press Convert, and copy or download the extracted text. It is free and needs no sign-up."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with transparent PNGs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Transparent areas are placed on a white background before recognition, so text on transparent PNG graphics, logos and overlays is read correctly instead of disappearing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "PNG to text or JPG to text: which is better?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PNG is usually better for screenshots, diagrams and text-heavy graphics because it does not blur edges with compression. JPG is fine for photos of documents. This tool accepts both, so use whichever file you have."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I paste a screenshot directly?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Most screenshots are saved as PNG. Copy the screenshot, click this page, press Ctrl+V, and the image is added ready to convert. This is the fastest way to copy text from an error message, receipt or chat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my PNG uploaded anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Recognition runs locally in your browser, so your file never leaves your device."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../"><img src="../favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="../">Image to Text</a><a href="../jpg-to-word/">JPG to Word</a><a href="../png-to-text/">PNG to Text</a><a href="../pdf-to-text/">PDF to Text</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Home</a> &rsaquo; PNG to Text</p>
+<div class="hero"><h1>PNG to Text Converter</h1><p class="lead">Convert PNG to text online for free. Paste a screenshot or drop in a PNG file and extract editable text, with transparent backgrounds handled automatically.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" data-mode="text" tabindex="0" role="button"
+       aria-label="Add files by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your PNG here, or paste a screenshot with Ctrl+V</p>
+    <p>PNG, JPG and other images &middot; up to 5 files &middot; 15 MB each &middot; transparent PNG supported</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="image/png,image/*" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label for="language">Text language
+      <select id="language"><option value="eng">English</option><option value="spa">Spanish</option><option value="fra">French</option><option value="deu">German</option><option value="ita">Italian</option><option value="por">Portuguese</option><option value="nld">Dutch</option><option value="hin">Hindi</option><option value="urd">Urdu</option><option value="ara">Arabic</option><option value="tur">Turkish</option><option value="rus">Russian</option><option value="chi_sim">Chinese (Simplified)</option><option value="jpn">Japanese</option><option value="kor">Korean</option></select>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert PNG to Text</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="progress" id="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+  <div class="result" id="result-wrap" hidden>
+    <label for="result">Extracted text (you can edit it before copying or downloading)</label>
+    <textarea id="result" dir="auto" placeholder="Your converted text will appear here..."></textarea>
+    <div class="actions">
+      <button class="btn" id="copy-btn" type="button">Copy Text</button>
+      <button class="btn secondary" id="download-txt" type="button">Download .txt</button>
+      
+      <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+    </div>
+  </div>
+</section>
+<section>
+<h2>Extract Text from PNG Images and Screenshots</h2>
+<p>This png to text converter reads the words inside PNG files and turns them into editable text. PNG is the format screenshots, diagrams, app screens and exported graphics usually arrive in, and its sharp edges make it ideal for OCR. Whether you need to extract text from a png receipt, copy an error message, or pull the words out of a slide, add the file above and convert it in seconds.</p>
+<p>Transparent PNGs are handled properly: the image is placed on a white background before recognition, so light text and logo lettering do not vanish. And because everything runs in your browser, your screenshot is never uploaded anywhere.</p>
+</section>
+<section>
+<h2>How to Convert PNG to Text</h2>
+<ol class="steps">
+<li><strong>Add the PNG</strong> by dragging and dropping, browsing, or pasting a screenshot with Ctrl+V.</li>
+<li><strong>Choose the language</strong> of the text.</li>
+<li><strong>Press Convert PNG to Text</strong> and follow the progress bar.</li>
+<li><strong>Edit, copy or download</strong> the extracted text.</li>
+</ol>
+</section>
+<section>
+<h2>When PNG Beats JPG for OCR</h2>
+<div class="grid">
+<div class="card"><h3>Screenshots</h3><p>Screen captures are stored as PNG and keep every letter crisp, so screenshot text converts with very few mistakes.</p></div>
+<div class="card"><h3>Graphics and diagrams</h3><p>Labels, charts and infographics exported as PNG keep clean edges that OCR reads far better than compressed photos.</p></div>
+<div class="card"><h3>Transparent images</h3><p>Logos and overlays with transparent backgrounds are flattened onto white automatically before reading.</p></div>
+</div>
+<p>Working with a camera photo instead? The <a href="../">image to text converter</a> homepage is tuned for JPG photos and documents, and if the end result needs to be a Word file, use the <a href="../jpg-to-word/">JPG to Word converter</a>.</p>
+</section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>How do I extract text from a PNG image?</summary><p>Drag your PNG file into the box above, browse for it, or paste a screenshot with Ctrl+V. Choose the language, press Convert, and copy or download the extracted text. It is free and needs no sign-up.</p></details><details><summary>Does it work with transparent PNGs?</summary><p>Yes. Transparent areas are placed on a white background before recognition, so text on transparent PNG graphics, logos and overlays is read correctly instead of disappearing.</p></details><details><summary>PNG to text or JPG to text: which is better?</summary><p>PNG is usually better for screenshots, diagrams and text-heavy graphics because it does not blur edges with compression. JPG is fine for photos of documents. This tool accepts both, so use whichever file you have.</p></details><details><summary>Can I paste a screenshot directly?</summary><p>Yes. Most screenshots are saved as PNG. Copy the screenshot, click this page, press Ctrl+V, and the image is added ready to convert. This is the fastest way to copy text from an error message, receipt or chat.</p></details><details><summary>Is my PNG uploaded anywhere?</summary><p>No. Recognition runs locally in your browser, so your file never leaves your device.</p></details></section><section><h2>More Free Tools</h2><div class="related"><a href="../"><strong>Image to Text Converter</strong><span>Extract editable text from JPG, PNG, photo and screenshot images.</span></a><a href="../jpg-to-word/"><strong>JPG to Word Converter</strong><span>Convert a JPG image into an editable Word document (.docx).</span></a><a href="../pdf-to-text/"><strong>PDF to Text Converter</strong><span>Extract text from PDFs, including scanned pages with OCR.</span></a></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" defer></script>
+<script src="../assets/ocr.js" defer></script>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

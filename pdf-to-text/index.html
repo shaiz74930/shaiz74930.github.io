@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF to Text Converter - Extract Text from PDF and Scanned PDF | PixText</title>
+<meta name="description" content="Free PDF to text converter. Extract text from digital PDFs instantly and read scanned PDF pages with OCR. Up to 50 pages, no sign-up, files stay in your browser.">
+<link rel="canonical" href="https://shaiz74930.github.io/pdf-to-text/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="PDF to Text Converter - Extract Text from PDF and Scanned PDF | PixText">
+<meta property="og:description" content="Free PDF to text converter. Extract text from digital PDFs instantly and read scanned PDF pages with OCR. Up to 50 pages, no sign-up, files stay in your browser.">
+<meta property="og:url" content="https://shaiz74930.github.io/pdf-to-text/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "PDF to Text Converter",
+   "url": "https://shaiz74930.github.io/pdf-to-text/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free PDF to text converter. Extract text from digital PDFs instantly and read scanned PDF pages with OCR. Up to 50 pages, no sign-up, files stay in your browser."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shaiz74930.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PDF to Text",
+     "item": "https://shaiz74930.github.io/pdf-to-text/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert PDF to text online?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add your PDF above and press Convert. If the PDF contains a text layer, the words are extracted exactly, page by page. If a page is a scanned image with no text layer, OCR reads it automatically. Then copy or download the result."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it copy text from a scanned PDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Many pdf to text tools return nothing for scanned documents because there is no embedded text to extract. This converter detects scanned pages and runs OCR on them, so scanned contracts, book pages and photographed documents still produce editable text."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many pages can I convert?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 50 pages and 25 MB per PDF. Longer documents should be split into parts. Progress is shown page by page, and scanned pages take longer because each one is read with OCR."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the layout and tables be preserved?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Text is extracted in reading order with page markers, which is ideal for editing and searching. Exact columns, tables and fonts are simplified, so check the result before using it in a formatted document."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my PDF uploaded to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The PDF is opened and processed entirely in your browser. Nothing is uploaded, stored or shared, which makes it suitable for private and business documents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if the PDF is password-protected?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Remove the password first, then convert. Protected files cannot be opened by the browser-based reader."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../"><img src="../favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="../">Image to Text</a><a href="../jpg-to-word/">JPG to Word</a><a href="../png-to-text/">PNG to Text</a><a href="../pdf-to-text/">PDF to Text</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Home</a> &rsaquo; PDF to Text</p>
+<div class="hero"><h1>PDF to Text Converter</h1><p class="lead">Convert PDF to text online for free. Embedded text is extracted exactly, and scanned pages are read automatically with OCR, all privately in your browser.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" data-mode="pdf" tabindex="0" role="button"
+       aria-label="Add files by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your PDF here</p>
+    <p>Text PDFs and scanned PDFs &middot; up to 50 pages &middot; 25 MB &middot; processed in your browser</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="application/pdf,.pdf" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label for="language">Text language
+      <select id="language"><option value="eng">English</option><option value="spa">Spanish</option><option value="fra">French</option><option value="deu">German</option><option value="ita">Italian</option><option value="por">Portuguese</option><option value="nld">Dutch</option><option value="hin">Hindi</option><option value="urd">Urdu</option><option value="ara">Arabic</option><option value="tur">Turkish</option><option value="rus">Russian</option><option value="chi_sim">Chinese (Simplified)</option><option value="jpn">Japanese</option><option value="kor">Korean</option></select>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert PDF to Text</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="progress" id="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+  <div class="result" id="result-wrap" hidden>
+    <label for="result">Extracted text (you can edit it before copying or downloading)</label>
+    <textarea id="result" dir="auto" placeholder="Your converted text will appear here..."></textarea>
+    <div class="actions">
+      <button class="btn" id="copy-btn" type="button">Copy Text</button>
+      <button class="btn secondary" id="download-txt" type="button">Download .txt</button>
+      
+      <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+    </div>
+  </div>
+</section>
+<section>
+<h2>PDF to Text That Also Handles Scanned Pages</h2>
+<p>Most pdf to text converters only extract the text layer that is already embedded in a PDF. That works for documents exported from Word or a browser, but a scanned PDF is really a stack of images, so those tools return an empty result. This converter does both jobs: it extracts the embedded text first for a perfect copy, and any page without a text layer is rendered and read with OCR automatically. One tool therefore covers digital PDFs and scanned paperwork alike.</p>
+</section>
+<section>
+<h2>How to Extract Text from a PDF</h2>
+<ol class="steps">
+<li><strong>Add your PDF</strong> by dragging and dropping it into the box or browsing for it.</li>
+<li><strong>Choose the language</strong> used in the document; it matters for scanned pages read by OCR.</li>
+<li><strong>Press Convert PDF to Text</strong> and follow the page-by-page progress.</li>
+<li><strong>Review the result.</strong> Pages are labelled, and scanned pages are noted in the status message.</li>
+<li><strong>Copy or download</strong> the extracted text as a .txt file.</li>
+</ol>
+</section>
+<section>
+<h2>Two Ways Your PDF Is Read</h2>
+<div class="grid">
+<div class="card"><h3>Text layer extraction</h3><p>For digital PDFs the exact embedded words are pulled out, so spelling and punctuation match the original perfectly.</p></div>
+<div class="card"><h3>OCR fallback</h3><p>Scanned pages are turned into images and read with OCR, the same engine behind our <a href="../">image to text converter</a>.</p></div>
+<div class="card"><h3>Private by design</h3><p>The file is processed in your browser and never uploaded, so contracts and statements stay on your device.</p></div>
+</div>
+<p>Only have a photo of one page? The <a href="../">image to text converter</a> is faster for single images, and the <a href="../jpg-to-word/">JPG to Word converter</a> turns a document photo into an editable Word file.</p>
+</section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>How do I convert PDF to text online?</summary><p>Add your PDF above and press Convert. If the PDF contains a text layer, the words are extracted exactly, page by page. If a page is a scanned image with no text layer, OCR reads it automatically. Then copy or download the result.</p></details><details><summary>Can it copy text from a scanned PDF?</summary><p>Yes. Many pdf to text tools return nothing for scanned documents because there is no embedded text to extract. This converter detects scanned pages and runs OCR on them, so scanned contracts, book pages and photographed documents still produce editable text.</p></details><details><summary>How many pages can I convert?</summary><p>Up to 50 pages and 25 MB per PDF. Longer documents should be split into parts. Progress is shown page by page, and scanned pages take longer because each one is read with OCR.</p></details><details><summary>Will the layout and tables be preserved?</summary><p>Text is extracted in reading order with page markers, which is ideal for editing and searching. Exact columns, tables and fonts are simplified, so check the result before using it in a formatted document.</p></details><details><summary>Is my PDF uploaded to a server?</summary><p>No. The PDF is opened and processed entirely in your browser. Nothing is uploaded, stored or shared, which makes it suitable for private and business documents.</p></details><details><summary>What if the PDF is password-protected?</summary><p>Remove the password first, then convert. Protected files cannot be opened by the browser-based reader.</p></details></section><section><h2>More Free Tools</h2><div class="related"><a href="../"><strong>Image to Text Converter</strong><span>Extract editable text from JPG, PNG, photo and screenshot images.</span></a><a href="../jpg-to-word/"><strong>JPG to Word Converter</strong><span>Convert a JPG image into an editable Word document (.docx).</span></a><a href="../png-to-text/"><strong>PNG to Text Converter</strong><span>Extract text from PNG images and screenshots, with paste support.</span></a></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="../assets/ocr.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</body>
+</html>

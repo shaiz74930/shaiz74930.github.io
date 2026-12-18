@@ -1,0 +1,16 @@
+{
+ "name": "PixText - Image to Text Tools",
+ "short_name": "PixText",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#f7f8fc",
+ "theme_color": "#4f46e5",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ],
+ "scope": "/"
+}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image to Text Converter - Extract Text from Images Online Free | PixText</title>
+<meta name="description" content="Free image to text converter. Convert JPG, PNG, JPEG, photo and screenshot images to editable text online with OCR. No sign-up, files stay in your browser.">
+<link rel="canonical" href="https://shaiz74930.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="Image to Text Converter - Extract Text from Images Online Free | PixText">
+<meta property="og:description" content="Free image to text converter. Convert JPG, PNG, JPEG, photo and screenshot images to editable text online with OCR. No sign-up, files stay in your browser.">
+<meta property="og:url" content="https://shaiz74930.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Image to Text Converter",
+   "url": "https://shaiz74930.github.io/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free image to text converter. Convert JPG, PNG, JPEG, photo and screenshot images to editable text online with OCR. No sign-up, files stay in your browser."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert an image to text online for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add your image to the box above by dragging and dropping it, browsing for it, or pasting it with Ctrl+V. Choose the language of the text, press Convert, and the extracted text appears in an editable box that you can copy or download as a .txt file. There is no sign-up and no charge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which image formats can I convert?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPG, JPEG, PNG, GIF, BMP, WebP and most other common image formats work. Whether you call it jpg to text, jpeg to text, png to text or photo to text, the same converter handles it. You can add up to 5 images at a time, each up to 15 MB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I extract text from a screenshot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Take your screenshot, click on this page, and press Ctrl+V (or Cmd+V on a Mac) to paste it straight into the converter. Screenshot to text works well for error messages, receipts, chat messages and slides."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my image uploaded to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The OCR runs entirely inside your browser using JavaScript, so your image never leaves your device. That makes this image to text converter safe for documents, ID cards, invoices and other private material."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate is the text extraction?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Accuracy depends on image quality. Sharp, straight, well-lit images with clear printed text usually convert almost perfectly. Blurry, tilted or very small text may contain mistakes, which is why the result is fully editable before you copy or download it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it read handwriting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only to a limited degree. Standard OCR is built for printed text, so neat block handwriting may partly work, but cursive or messy notes will not convert reliably. For handwritten notes, type the key parts manually or use a dedicated AI handwriting tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages are supported?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "English is selected by default, and you can also choose Spanish, French, German, Italian, Portuguese, Dutch, Hindi, Urdu, Arabic, Turkish, Russian, Chinese, Japanese and Korean. Pick the language that matches your image for the best result."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="./"><img src="favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="./">Image to Text</a><a href="jpg-to-word/">JPG to Word</a><a href="png-to-text/">PNG to Text</a><a href="pdf-to-text/">PDF to Text</a></nav>
+</div></header>
+<main class="wrap">
+
+<div class="hero"><h1>Image to Text Converter</h1><p class="lead">Convert image to text online for free. Drop in a JPG, PNG, photo or screenshot and extract editable text in seconds with OCR that runs privately in your browser.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" data-mode="text" tabindex="0" role="button"
+       aria-label="Add files by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your image here, or paste it with Ctrl+V</p>
+    <p>JPG, PNG, JPEG, GIF, BMP or WebP &middot; up to 5 images &middot; 15 MB each &middot; processed in your browser</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="image/*" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label for="language">Text language
+      <select id="language"><option value="eng">English</option><option value="spa">Spanish</option><option value="fra">French</option><option value="deu">German</option><option value="ita">Italian</option><option value="por">Portuguese</option><option value="nld">Dutch</option><option value="hin">Hindi</option><option value="urd">Urdu</option><option value="ara">Arabic</option><option value="tur">Turkish</option><option value="rus">Russian</option><option value="chi_sim">Chinese (Simplified)</option><option value="jpn">Japanese</option><option value="kor">Korean</option></select>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert Image to Text</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="progress" id="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+  <div class="result" id="result-wrap" hidden>
+    <label for="result">Extracted text (you can edit it before copying or downloading)</label>
+    <textarea id="result" dir="auto" placeholder="Your converted text will appear here..."></textarea>
+    <div class="actions">
+      <button class="btn" id="copy-btn" type="button">Copy Text</button>
+      <button class="btn secondary" id="download-txt" type="button">Download .txt</button>
+      
+      <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+    </div>
+  </div>
+</section>
+<section>
+<h2>What Is an Image to Text Converter?</h2>
+<p>An image to text converter uses OCR (optical character recognition) to read the words inside a picture and turn them into editable, searchable text. Instead of retyping a page from a photo, you drop the image into this free online tool and copy the text out in seconds. People use it as a jpg to text converter for scanned pages, a photo to text tool for notes and whiteboards, a picture to text converter for slides, and an img to text extractor for screenshots.</p>
+<p>Unlike many converters, this one never uploads your file. The recognition engine runs locally in your browser, so converting image to text online stays private even for invoices, contracts and personal documents.</p>
+</section>
+<section>
+<h2>How to Extract Text from an Image</h2>
+<ol class="steps">
+<li><strong>Add your image.</strong> Drag and drop it into the box, click Browse Files, or paste a screenshot with Ctrl+V. You can add up to 5 images at once.</li>
+<li><strong>Choose the language</strong> that matches the text in your image.</li>
+<li><strong>Press Convert Image to Text</strong> and watch the progress bar while OCR reads each image.</li>
+<li><strong>Review and edit</strong> the extracted text in the result box.</li>
+<li><strong>Copy the text</strong> or download it as a .txt file.</li>
+</ol>
+</section>
+<section>
+<h2>Why Use This Converter?</h2>
+<div class="grid">
+<div class="card"><h3>Private by design</h3><p>Your images are processed on your own device. Nothing is uploaded, stored or shared, which matters for sensitive documents.</p></div>
+<div class="card"><h3>Every common format</h3><p>JPG to text, JPEG to text, PNG to text, photo to text and screenshot to text all work in the same tool, including transparent PNGs.</p></div>
+<div class="card"><h3>Batch conversion</h3><p>Convert up to 5 images in one session, for example several pages of notes or a set of receipts, with each result labelled by file name.</p></div>
+<div class="card"><h3>Editable results</h3><p>The extracted text lands in an editable box, so you can fix a word, copy it, or download it as a text file right away.</p></div>
+<div class="card"><h3>15 languages</h3><p>From English and Spanish to Urdu, Hindi, Arabic and Chinese, pick the language of your image for cleaner recognition.</p></div>
+<div class="card"><h3>Free, no account</h3><p>No sign-up, no watermark, no daily account limits. Open the page and convert.</p></div>
+</div>
+</section>
+<section>
+<h2>Common Uses</h2>
+<h3>Students and teachers</h3>
+<p>Turn photos of textbook pages, worksheets and class notes into editable text for assignments, summaries and study material.</p>
+<h3>Office and business work</h3>
+<p>Extract text from invoices, receipts, contracts and printed reports so the content can be searched, edited and filed digitally.</p>
+<h3>Everyday tasks</h3>
+<p>Copy text from a screenshot, a sign, a menu, a product label or a book page without typing it out by hand.</p>
+</section>
+<section>
+<h2>Tips for the Best Accuracy</h2>
+<ul>
+<li>Use the sharpest image you have; avoid blur and heavy shadows.</li>
+<li>Keep the page straight and fill most of the frame with the text.</li>
+<li>Crop out backgrounds and unrelated objects before converting.</li>
+<li>Choose the correct language; the wrong one is the most common cause of garbled output.</li>
+<li>For screenshots, paste at full size instead of uploading a compressed copy.</li>
+</ul>
+</section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>How do I convert an image to text online for free?</summary><p>Add your image to the box above by dragging and dropping it, browsing for it, or pasting it with Ctrl+V. Choose the language of the text, press Convert, and the extracted text appears in an editable box that you can copy or download as a .txt file. There is no sign-up and no charge.</p></details><details><summary>Which image formats can I convert?</summary><p>JPG, JPEG, PNG, GIF, BMP, WebP and most other common image formats work. Whether you call it jpg to text, jpeg to text, png to text or photo to text, the same converter handles it. You can add up to 5 images at a time, each up to 15 MB.</p></details><details><summary>Can I extract text from a screenshot?</summary><p>Yes. Take your screenshot, click on this page, and press Ctrl+V (or Cmd+V on a Mac) to paste it straight into the converter. Screenshot to text works well for error messages, receipts, chat messages and slides.</p></details><details><summary>Is my image uploaded to a server?</summary><p>No. The OCR runs entirely inside your browser using JavaScript, so your image never leaves your device. That makes this image to text converter safe for documents, ID cards, invoices and other private material.</p></details><details><summary>How accurate is the text extraction?</summary><p>Accuracy depends on image quality. Sharp, straight, well-lit images with clear printed text usually convert almost perfectly. Blurry, tilted or very small text may contain mistakes, which is why the result is fully editable before you copy or download it.</p></details><details><summary>Can it read handwriting?</summary><p>Only to a limited degree. Standard OCR is built for printed text, so neat block handwriting may partly work, but cursive or messy notes will not convert reliably. For handwritten notes, type the key parts manually or use a dedicated AI handwriting tool.</p></details><details><summary>Which languages are supported?</summary><p>English is selected by default, and you can also choose Spanish, French, German, Italian, Portuguese, Dutch, Hindi, Urdu, Arabic, Turkish, Russian, Chinese, Japanese and Korean. Pick the language that matches your image for the best result.</p></details></section><section><h2>More Free Tools</h2><div class="related"><a href="jpg-to-word/"><strong>JPG to Word Converter</strong><span>Convert a JPG image into an editable Word document (.docx).</span></a><a href="png-to-text/"><strong>PNG to Text Converter</strong><span>Extract text from PNG images and screenshots, with paste support.</span></a><a href="pdf-to-text/"><strong>PDF to Text Converter</strong><span>Extract text from PDFs, including scanned pages with OCR.</span></a></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy-policy/">Privacy Policy</a><a href="terms/">Terms</a><a href="disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" defer></script>
+<script src="assets/ocr.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
