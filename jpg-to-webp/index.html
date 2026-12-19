@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JPG to WebP Converter - Convert JPG to WebP Online Free | PixText</title>
+<meta name="description" content="Free JPG to WebP converter. Convert JPG to WebP online in bulk and shrink photos for faster websites. Quality control, no sign-up, no uploads.">
+<link rel="canonical" href="https://shaiz74930.github.io/jpg-to-webp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="JPG to WebP Converter - Convert JPG to WebP Online Free | PixText">
+<meta property="og:description" content="Free JPG to WebP converter. Convert JPG to WebP online in bulk and shrink photos for faster websites. Quality control, no sign-up, no uploads.">
+<meta property="og:url" content="https://shaiz74930.github.io/jpg-to-webp/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "JPG to WebP Converter",
+   "url": "https://shaiz74930.github.io/jpg-to-webp/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free JPG to WebP converter. Convert JPG to WebP online in bulk and shrink photos for faster websites. Quality control, no sign-up, no uploads."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shaiz74930.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "JPG to WebP",
+     "item": "https://shaiz74930.github.io/jpg-to-webp/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert JPG to WebP online for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add your JPG files above, set quality, press Convert to WebP, and download. Up to 10 images at once, free, with no sign-up and no uploads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much smaller is WebP than JPG?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Typically 25-35% smaller at comparable quality, though it varies by image. Each result card shows the exact original and converted sizes so you can see your saving."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What quality should I use for a website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Around 80-85% is a good balance for photos. Use 90%+ for hero images or product shots where detail sells."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will WebP work in all browsers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All modern browsers support WebP. Very old software may not open .webp files; keep JPG originals if you share files offline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are my photos uploaded to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Conversion happens in your browser; photos never leave your device."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../"><img src="../favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="../">Image to Text</a><a href="../jpg-to-word/">JPG to Word</a><a href="../png-to-text/">PNG to Text</a><a href="../pdf-to-text/">PDF to Text</a><a href="../image-converter/">Image Converter</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Home</a> &rsaquo; JPG to WebP</p>
+<div class="hero"><h1>JPG to WebP Converter</h1><p class="lead">Convert JPG to WebP online for free and make your photos dramatically smaller for websites, with a quality slider to keep them looking sharp.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" id="converter" data-from="jpg" data-to="webp" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" tabindex="0" role="button"
+       aria-label="Add images by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your JPG here, or paste with Ctrl+V</p>
+    <p>JPG images &middot; up to 10 files &middot; 15 MB each &middot; converted in your browser, never uploaded</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="image/jpeg,image/*" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label id="quality-wrap" for="quality">Quality <span id="quality-value">92%</span>
+      <input type="range" id="quality" min="10" max="100" value="92" aria-label="WebP quality">
+      <span class="hint">Lower quality = smaller file</span>
+    </label>
+    <label id="bg-wrap" for="bg-color" hidden>Background color
+      <input type="color" id="bg-color" value="#ffffff">
+      <span class="hint">Fills transparent areas (JPG has no transparency)</span>
+    </label>
+    <label for="resize-width">Resize width (px, optional)
+      <input type="number" id="resize-width" min="1" max="10000" placeholder="Keep original">
+      <span class="hint">Height scales automatically</span>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert to WebP</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="results" id="results"></div>
+  <div class="actions" id="result-actions" hidden>
+    <button class="btn" id="download-all" type="button">Download All</button>
+    <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+  </div>
+</section>
+<section>
+<h2>Why Convert JPG to WebP?</h2>
+<p>WebP typically produces files 25-35% smaller than JPG at similar visual quality, which is why most modern websites serve it. This jpg to webp converter lets you batch-convert photos for your site, blog or store without installing software - the same tool for jpg to webp, jpeg to webp and convert jpg to webp online searches.</p><p>Smaller images mean faster page loads, and page speed is something both visitors and Google care about. Use the quality slider to find your sweet spot - around 80-85% is a common choice for web photos - and compare original vs converted size on every result before downloading.</p>
+</section>
+<section>
+<h2>How to Convert JPG to WebP</h2>
+<ol class="steps"><li><strong>Add your JPG photos</strong> by dragging and dropping, browsing, or pasting - up to 10 at a time.</li><li><strong>Set the quality</strong> (80-92% suits most web use) and optionally a resize width.</li><li><strong>Press Convert to WebP</strong> and check how much smaller each file became.</li><li><strong>Download</strong> individually or with Download All.</li></ol>
+</section>
+<section>
+<h2>Benefits of WebP for Websites</h2>
+<div class="grid"><div class="card"><h3>Smaller pages</h3><p>Photos are usually the heaviest part of a page; WebP cuts that weight significantly.</p></div><div class="card"><h3>Faster loading</h3><p>Lighter images load quicker on mobile connections, keeping visitors on the page.</p></div><div class="card"><h3>Modern browser support</h3><p>Chrome, Edge, Firefox and Safari all display WebP, so it is safe for general web use.</p></div></div>
+<p>Working with PNG graphics instead? The <a href="../png-to-webp/">PNG to WebP converter</a> keeps transparency while shrinking the file. And if an image contains text you need, extract it with the <a href="../">image to text converter</a>.</p>
+</section>
+<section><h2>More Free Tools</h2><div class="related"><a href="../png-to-webp/"><strong>PNG to WebP Converter</strong><span>Shrink PNGs to WebP while keeping transparency.</span></a><a href="../webp-to-jpg/"><strong>WebP to JPG Converter</strong><span>Convert WebP back to universally compatible JPG.</span></a><a href="../image-converter/"><strong>Image Converter</strong><span>All JPG, PNG and WebP converters in one place.</span></a><a href="../"><strong>Image to Text Converter</strong><span>Extract editable text from JPG, PNG, photo and screenshot images.</span></a></div></section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>How do I convert JPG to WebP online for free?</summary><p>Add your JPG files above, set quality, press Convert to WebP, and download. Up to 10 images at once, free, with no sign-up and no uploads.</p></details><details><summary>How much smaller is WebP than JPG?</summary><p>Typically 25-35% smaller at comparable quality, though it varies by image. Each result card shows the exact original and converted sizes so you can see your saving.</p></details><details><summary>What quality should I use for a website?</summary><p>Around 80-85% is a good balance for photos. Use 90%+ for hero images or product shots where detail sells.</p></details><details><summary>Will WebP work in all browsers?</summary><p>All modern browsers support WebP. Very old software may not open .webp files; keep JPG originals if you share files offline.</p></details><details><summary>Are my photos uploaded to a server?</summary><p>No. Conversion happens in your browser; photos never leave your device.</p></details></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text, and images between JPG, PNG and WebP formats. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="../image-converter/">Image Converter</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="../assets/convert.js" defer></script>
+</body>
+</html>

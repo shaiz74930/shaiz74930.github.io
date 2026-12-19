@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNG to WebP Converter - Convert PNG to WebP Online Free | PixText</title>
+<meta name="description" content="Free PNG to WebP converter. Convert PNG to WebP online in bulk, keep transparency, and shrink files for the web. No sign-up, no uploads.">
+<link rel="canonical" href="https://shaiz74930.github.io/png-to-webp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="PNG to WebP Converter - Convert PNG to WebP Online Free | PixText">
+<meta property="og:description" content="Free PNG to WebP converter. Convert PNG to WebP online in bulk, keep transparency, and shrink files for the web. No sign-up, no uploads.">
+<meta property="og:url" content="https://shaiz74930.github.io/png-to-webp/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "PNG to WebP Converter",
+   "url": "https://shaiz74930.github.io/png-to-webp/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free PNG to WebP converter. Convert PNG to WebP online in bulk, keep transparency, and shrink files for the web. No sign-up, no uploads."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shaiz74930.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PNG to WebP",
+     "item": "https://shaiz74930.github.io/png-to-webp/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert PNG to WebP online for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add your PNG files above, choose quality, press Convert to WebP, and download. Up to 10 at a time, free, no sign-up, nothing uploaded."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does PNG to WebP keep transparency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. WebP supports transparency just like PNG, so logos and cut-out graphics keep their transparent backgrounds."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much smaller will my files get?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Often half the size or less for graphics and screenshots. Each result card shows the before-and-after sizes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What quality setting is best?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "85-92% suits most graphics. For flat-color logos you can go lower; check the preview before downloading."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my PNG uploaded anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Everything runs locally in your browser."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../"><img src="../favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="../">Image to Text</a><a href="../jpg-to-word/">JPG to Word</a><a href="../png-to-text/">PNG to Text</a><a href="../pdf-to-text/">PDF to Text</a><a href="../image-converter/">Image Converter</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Home</a> &rsaquo; PNG to WebP</p>
+<div class="hero"><h1>PNG to WebP Converter</h1><p class="lead">Convert PNG to WebP online for free. Keep transparency, slash the file size, and get web-ready images converted privately in your browser.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" id="converter" data-from="png" data-to="webp" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" tabindex="0" role="button"
+       aria-label="Add images by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your PNG here, or paste with Ctrl+V</p>
+    <p>PNG images &middot; up to 10 files &middot; 15 MB each &middot; converted in your browser, never uploaded</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="image/png,image/*" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label id="quality-wrap" for="quality">Quality <span id="quality-value">92%</span>
+      <input type="range" id="quality" min="10" max="100" value="92" aria-label="WebP quality">
+      <span class="hint">Lower quality = smaller file</span>
+    </label>
+    <label id="bg-wrap" for="bg-color" hidden>Background color
+      <input type="color" id="bg-color" value="#ffffff">
+      <span class="hint">Fills transparent areas (JPG has no transparency)</span>
+    </label>
+    <label for="resize-width">Resize width (px, optional)
+      <input type="number" id="resize-width" min="1" max="10000" placeholder="Keep original">
+      <span class="hint">Height scales automatically</span>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert to WebP</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="results" id="results"></div>
+  <div class="actions" id="result-actions" hidden>
+    <button class="btn" id="download-all" type="button">Download All</button>
+    <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+  </div>
+</section>
+<section>
+<h2>Why Convert PNG to WebP?</h2>
+<p>PNG graphics, logos and screenshots are often far heavier than they need to be online. This png to webp converter re-encodes them as WebP, which supports the same transparency as PNG at a much smaller file size - ideal for website graphics, icons and product images. It covers png to webp and convert png to webp online in one tool.</p><p>Unlike converting to JPG, nothing gets flattened: transparent areas stay transparent. The quality slider controls the size-versus-clarity balance, and each result shows exactly how much smaller your file became.</p>
+</section>
+<section>
+<h2>How to Convert PNG to WebP</h2>
+<ol class="steps"><li><strong>Add your PNG files</strong> by dragging and dropping, browsing, or pasting - up to 10 at once, 15 MB each.</li><li><strong>Set quality</strong> and optionally a resize width for web dimensions.</li><li><strong>Press Convert to WebP</strong> and compare file sizes.</li><li><strong>Download</strong> each file or the whole batch.</li></ol>
+</section>
+<section>
+<h2>Why WebP Beats PNG on the Web</h2>
+<div class="grid"><div class="card"><h3>Transparency kept</h3><p>Logos and graphics keep clean transparent edges, exactly as in PNG.</p></div><div class="card"><h3>Far smaller files</h3><p>WebP versions of PNG graphics are commonly 50% or more smaller.</p></div><div class="card"><h3>Faster pages</h3><p>Lighter graphics mean quicker loads and happier visitors on mobile.</p></div></div>
+<p>Need maximum compatibility instead of minimum size? The <a href="../png-to-jpg/">PNG to JPG converter</a> flattens transparency onto a color you choose. To pull text out of a PNG, use <a href="../png-to-text/">PNG to Text</a>.</p>
+</section>
+<section><h2>More Free Tools</h2><div class="related"><a href="../jpg-to-webp/"><strong>JPG to WebP Converter</strong><span>Shrink JPG photos into WebP for faster pages.</span></a><a href="../webp-to-png/"><strong>WebP to PNG Converter</strong><span>Convert WebP back to PNG with transparency.</span></a><a href="../image-converter/"><strong>Image Converter</strong><span>All JPG, PNG and WebP converters in one place.</span></a><a href="../png-to-text/"><strong>PNG to Text Converter</strong><span>Extract text from PNG images and screenshots, with paste support.</span></a></div></section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>How do I convert PNG to WebP online for free?</summary><p>Add your PNG files above, choose quality, press Convert to WebP, and download. Up to 10 at a time, free, no sign-up, nothing uploaded.</p></details><details><summary>Does PNG to WebP keep transparency?</summary><p>Yes. WebP supports transparency just like PNG, so logos and cut-out graphics keep their transparent backgrounds.</p></details><details><summary>How much smaller will my files get?</summary><p>Often half the size or less for graphics and screenshots. Each result card shows the before-and-after sizes.</p></details><details><summary>What quality setting is best?</summary><p>85-92% suits most graphics. For flat-color logos you can go lower; check the preview before downloading.</p></details><details><summary>Is my PNG uploaded anywhere?</summary><p>No. Everything runs locally in your browser.</p></details></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text, and images between JPG, PNG and WebP formats. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="../image-converter/">Image Converter</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="../assets/convert.js" defer></script>
+</body>
+</html>

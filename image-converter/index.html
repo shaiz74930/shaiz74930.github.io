@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Converter - Convert JPG, PNG and WebP Online Free | PixText</title>
+<meta name="description" content="Free online image converter. Convert JPG, PNG and WebP images in bulk with quality, background and resize options. No sign-up, files stay in your browser.">
+<link rel="canonical" href="https://shaiz74930.github.io/image-converter/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="Image Converter - Convert JPG, PNG and WebP Online Free | PixText">
+<meta property="og:description" content="Free online image converter. Convert JPG, PNG and WebP images in bulk with quality, background and resize options. No sign-up, files stay in your browser.">
+<meta property="og:url" content="https://shaiz74930.github.io/image-converter/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Image Converter",
+   "url": "https://shaiz74930.github.io/image-converter/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free online image converter. Convert JPG, PNG and WebP images in bulk with quality, background and resize options. No sign-up, files stay in your browser."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shaiz74930.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Image Converter",
+     "item": "https://shaiz74930.github.io/image-converter/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What image formats can I convert here?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPG, PNG and WebP in any direction: JPG to PNG, PNG to JPG, WebP to JPG, JPG to WebP, PNG to WebP and WebP to PNG. Pick the target format above, or open a dedicated converter page for guidance on each pair."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this image converter really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. There is no sign-up, no watermark and no per-file fee. You can convert up to 10 images at a time, each up to 15 MB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are my images uploaded to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Every conversion runs inside your browser using canvas technology, so your images never leave your device. That makes it safe for private photos and documents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which format should I choose: JPG, PNG or WebP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPG for shareable photos at small size, PNG for graphics, screenshots and transparency you plan to edit, and WebP for the smallest files on websites. The dedicated pages explain each trade-off."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I resize images while converting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Enter a target width in pixels and the height scales automatically to keep the aspect ratio. Leave it blank to keep the original dimensions."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../"><img src="../favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="../">Image to Text</a><a href="../jpg-to-word/">JPG to Word</a><a href="../png-to-text/">PNG to Text</a><a href="../pdf-to-text/">PDF to Text</a><a href="../image-converter/">Image Converter</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Home</a> &rsaquo; Image Converter</p>
+<div class="hero"><h1>Image Converter</h1><p class="lead">Convert images between JPG, PNG and WebP online for free - in bulk, with quality and resize control, and without uploading a single file.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" id="converter" data-from="any" data-to="png" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" tabindex="0" role="button"
+       aria-label="Add images by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your images here, or paste with Ctrl+V</p>
+    <p>JPG, PNG or WebP &middot; up to 10 files &middot; 15 MB each &middot; converted in your browser, never uploaded</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="image/*" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label for="from-format">Convert from
+      <select id="from-format"><option value="any">Any image</option><option value="jpg">JPG</option><option value="png">PNG</option><option value="webp">WebP</option></select>
+    </label>
+    <label for="to-format">Convert to
+      <select id="to-format"><option value="png">PNG</option><option value="jpg">JPG</option><option value="webp">WebP</option></select>
+    </label>
+    <label id="quality-wrap" for="quality" hidden>Quality <span id="quality-value">92%</span>
+      <input type="range" id="quality" min="10" max="100" value="92" aria-label="PNG quality">
+      <span class="hint">Lower quality = smaller file</span>
+    </label>
+    <label id="bg-wrap" for="bg-color" hidden>Background color
+      <input type="color" id="bg-color" value="#ffffff">
+      <span class="hint">Fills transparent areas (JPG has no transparency)</span>
+    </label>
+    <label for="resize-width">Resize width (px, optional)
+      <input type="number" id="resize-width" min="1" max="10000" placeholder="Keep original">
+      <span class="hint">Height scales automatically</span>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert to PNG</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="results" id="results"></div>
+  <div class="actions" id="result-actions" hidden>
+    <button class="btn" id="download-all" type="button">Download All</button>
+    <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+  </div>
+</section>
+<section>
+<h2>All Image Converters in One Place</h2>
+<p>This free image converter changes pictures between JPG, PNG and WebP without uploading them anywhere. Use the tool above to convert any image to the format you pick, or open a dedicated page below for the exact conversion you need - jpg to png for lossless editing, png to jpg to shrink heavy screenshots, webp to jpg for compatibility, or jpg and png to webp to speed up a website.</p>
+<p>Every converter here shares the same extras that basic tools skip: bulk conversion of up to 10 images, drag and drop or Ctrl+V paste, a quality slider for JPG and WebP, a background-color picker when transparency must be flattened into JPG, optional resizing, before-and-after file sizes, and a Download All button. And because it all runs in your browser, private images stay private.</p>
+</section>
+<section>
+<h2>Choose Your Converter</h2>
+<div class="related">
+<a href="../jpg-to-png/"><strong>JPG to PNG Converter</strong><span>Turn JPG photos into lossless PNG files for editing.</span></a>
+<a href="../png-to-jpg/"><strong>PNG to JPG Converter</strong><span>Shrink PNGs into JPG with quality and background control.</span></a>
+<a href="../webp-to-jpg/"><strong>WebP to JPG Converter</strong><span>Make downloaded WebP images open everywhere as JPG.</span></a>
+<a href="../jpg-to-webp/"><strong>JPG to WebP Converter</strong><span>Smaller photos for faster-loading websites.</span></a>
+<a href="../png-to-webp/"><strong>PNG to WebP Converter</strong><span>Keep transparency, slash PNG file size.</span></a>
+<a href="../webp-to-png/"><strong>WebP to PNG Converter</strong><span>Editable PNGs with transparency preserved.</span></a>
+</div>
+</section>
+<section>
+<h2>How to Convert an Image</h2>
+<ol class="steps">
+<li><strong>Add up to 10 images</strong> by dragging and dropping, browsing, or pasting with Ctrl+V.</li>
+<li><strong>Pick the target format</strong> - PNG, JPG or WebP - and adjust quality, background color or resize width if needed.</li>
+<li><strong>Press Convert</strong> and compare original vs converted file sizes.</li>
+<li><strong>Download</strong> each file, or grab the whole batch with Download All.</li>
+</ol>
+</section>
+<section>
+<h2>JPG vs PNG vs WebP: Which Format When?</h2>
+<div class="grid">
+<div class="card"><h3>JPG</h3><p>Best for photographs you share or upload. Small files, opens everywhere, but no transparency and quality drops a little on every re-save.</p></div>
+<div class="card"><h3>PNG</h3><p>Best for screenshots, graphics, logos and anything with transparency or sharp text. Lossless and editable, but files can be large.</p></div>
+<div class="card"><h3>WebP</h3><p>Best for websites. Usually much smaller than both JPG and PNG at similar quality, with transparency support, though older software may not open it.</p></div>
+</div>
+<p>Need the words inside an image rather than a new format? Use the <a href="../">image to text converter</a>, <a href="../jpg-to-word/">JPG to Word</a>, <a href="../png-to-text/">PNG to Text</a> or <a href="../pdf-to-text/">PDF to Text</a> tools.</p>
+</section>
+<section><h2>More Free Tools</h2><div class="related"><a href="../"><strong>Image to Text Converter</strong><span>Extract editable text from JPG, PNG, photo and screenshot images.</span></a><a href="../png-to-text/"><strong>PNG to Text Converter</strong><span>Extract text from PNG images and screenshots, with paste support.</span></a><a href="../pdf-to-text/"><strong>PDF to Text Converter</strong><span>Extract text from PDFs, including scanned pages with OCR.</span></a></div></section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>What image formats can I convert here?</summary><p>JPG, PNG and WebP in any direction: JPG to PNG, PNG to JPG, WebP to JPG, JPG to WebP, PNG to WebP and WebP to PNG. Pick the target format above, or open a dedicated converter page for guidance on each pair.</p></details><details><summary>Is this image converter really free?</summary><p>Yes. There is no sign-up, no watermark and no per-file fee. You can convert up to 10 images at a time, each up to 15 MB.</p></details><details><summary>Are my images uploaded to a server?</summary><p>No. Every conversion runs inside your browser using canvas technology, so your images never leave your device. That makes it safe for private photos and documents.</p></details><details><summary>Which format should I choose: JPG, PNG or WebP?</summary><p>JPG for shareable photos at small size, PNG for graphics, screenshots and transparency you plan to edit, and WebP for the smallest files on websites. The dedicated pages explain each trade-off.</p></details><details><summary>Can I resize images while converting?</summary><p>Yes. Enter a target width in pixels and the height scales automatically to keep the aspect ratio. Leave it blank to keep the original dimensions.</p></details></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text, and images between JPG, PNG and WebP formats. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="../image-converter/">Image Converter</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="../assets/convert.js" defer></script>
+</body>
+</html>

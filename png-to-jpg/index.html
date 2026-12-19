@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNG to JPG Converter - Convert PNG to JPG Online Free | PixText</title>
+<meta name="description" content="Free PNG to JPG converter. Convert PNG to JPG online in bulk with quality control and background color for transparency. No sign-up, no uploads.">
+<link rel="canonical" href="https://shaiz74930.github.io/png-to-jpg/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixText">
+<meta property="og:title" content="PNG to JPG Converter - Convert PNG to JPG Online Free | PixText">
+<meta property="og:description" content="Free PNG to JPG converter. Convert PNG to JPG online in bulk with quality control and background color for transparency. No sign-up, no uploads.">
+<meta property="og:url" content="https://shaiz74930.github.io/png-to-jpg/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "PixText",
+   "url": "https://shaiz74930.github.io/"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "PNG to JPG Converter",
+   "url": "https://shaiz74930.github.io/png-to-jpg/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free PNG to JPG converter. Convert PNG to JPG online in bulk with quality control and background color for transparency. No sign-up, no uploads."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shaiz74930.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PNG to JPG",
+     "item": "https://shaiz74930.github.io/png-to-jpg/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert PNG to JPG online for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add your PNG files to the box above, choose a quality and background color, press Convert to JPG, then download. Up to 10 images at a time, no sign-up, and nothing is uploaded."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to transparent parts of my PNG?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JPG cannot store transparency, so transparent areas are filled with the background color you pick - white by default. Choose a color that matches where the image will be used."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What quality setting should I use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "92% is a good default for photos. For email or uploads with size limits, try 75-85%. Below about 60% you will start to see visible compression artifacts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will text in my PNG stay sharp as JPG?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mostly, at high quality, but JPG can add slight blur around sharp letters. For screenshots you plan to read or OCR, keep the PNG or use quality 95%+."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my PNG uploaded anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Conversion happens locally in your browser; your files never leave your device."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../"><img src="../favicon.svg" alt="PixText logo" width="32" height="32">Pix<span>Text</span></a>
+<nav class="main" aria-label="Tools"><a href="../">Image to Text</a><a href="../jpg-to-word/">JPG to Word</a><a href="../png-to-text/">PNG to Text</a><a href="../pdf-to-text/">PDF to Text</a><a href="../image-converter/">Image Converter</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Home</a> &rsaquo; PNG to JPG</p>
+<div class="hero"><h1>PNG to JPG Converter</h1><p class="lead">Convert PNG to JPG online for free and shrink big PNG files into lightweight JPGs, with quality and background-color control built in.</p>
+<ul class="badges"><li>Free to use</li><li>No sign-up</li><li>Files stay in your browser</li><li>Works on phone and computer</li></ul>
+</div>
+
+<section class="tool" id="converter" data-from="png" data-to="jpg" aria-label="Converter tool">
+  <div class="dropzone" id="dropzone" tabindex="0" role="button"
+       aria-label="Add images by clicking, dragging and dropping, or pasting">
+    <p class="big">Drag &amp; drop your PNG here, or paste with Ctrl+V</p>
+    <p>PNG images &middot; up to 10 files &middot; 15 MB each &middot; converted in your browser, never uploaded</p>
+    <p><span class="btn">Browse Files</span></p>
+  </div>
+  <input type="file" id="file-input" accept="image/png,image/*" multiple hidden>
+  <div class="previews" id="previews"></div>
+  <div class="controls">
+    <label id="quality-wrap" for="quality">Quality <span id="quality-value">92%</span>
+      <input type="range" id="quality" min="10" max="100" value="92" aria-label="JPG quality">
+      <span class="hint">Lower quality = smaller file</span>
+    </label>
+    <label id="bg-wrap" for="bg-color">Background color
+      <input type="color" id="bg-color" value="#ffffff">
+      <span class="hint">Fills transparent areas (JPG has no transparency)</span>
+    </label>
+    <label for="resize-width">Resize width (px, optional)
+      <input type="number" id="resize-width" min="1" max="10000" placeholder="Keep original">
+      <span class="hint">Height scales automatically</span>
+    </label>
+    <button class="btn" id="convert-btn" type="button" disabled>Convert to JPG</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="results" id="results"></div>
+  <div class="actions" id="result-actions" hidden>
+    <button class="btn" id="download-all" type="button">Download All</button>
+    <button class="btn secondary" id="clear-btn" type="button">Start Again</button>
+  </div>
+</section>
+<section>
+<h2>Why Convert PNG to JPG?</h2>
+<p>PNG files from screenshots and graphics can be surprisingly heavy. This png to jpg converter re-encodes them as JPG, which is usually a fraction of the size for photos and busy images - easier to email, upload to forms that only accept JPG, or post where file size limits apply. It works the same whether you call it png to jpg, png to jpeg or convert png to jpg online.</p><p>JPG has no transparency, so transparent areas of your PNG are flattened onto a background color you choose - white by default, or pick any color with the picker above. You also control quality: around 85-92% looks near-identical for most images while keeping the file small.</p>
+</section>
+<section>
+<h2>How to Convert PNG to JPG</h2>
+<ol class="steps"><li><strong>Add your PNG files</strong> by dragging and dropping, browsing, or pasting a screenshot with Ctrl+V - up to 10 at once.</li><li><strong>Set quality and background color.</strong> Lower quality means a smaller file; the background fills any transparent areas.</li><li><strong>Press Convert to JPG</strong> and compare original vs converted file size on each result.</li><li><strong>Download</strong> individually or with Download All.</li></ol>
+</section>
+<section>
+<h2>When JPG Is the Better Choice</h2>
+<div class="grid"><div class="card"><h3>Much smaller files</h3><p>A multi-megabyte PNG photo often becomes a few hundred kilobytes as JPG at 90% quality.</p></div><div class="card"><h3>Accepted everywhere</h3><p>Some forms, portals and older systems only accept JPG - converting takes seconds here.</p></div><div class="card"><h3>You control the trade-off</h3><p>The quality slider lets you choose between smallest size and best appearance for each batch.</p></div></div>
+<p>Keeping the PNG for its sharp text? Extract that text instead with the <a href="../png-to-text/">PNG to Text converter</a>. Need the reverse direction? Use the <a href="../jpg-to-png/">JPG to PNG converter</a>.</p>
+</section>
+<section><h2>More Free Tools</h2><div class="related"><a href="../jpg-to-png/"><strong>JPG to PNG Converter</strong><span>Convert JPG photos into lossless PNG files.</span></a><a href="../png-to-webp/"><strong>PNG to WebP Converter</strong><span>Even smaller files than JPG, with transparency kept.</span></a><a href="../image-converter/"><strong>Image Converter</strong><span>All JPG, PNG and WebP converters in one place.</span></a><a href="../png-to-text/"><strong>PNG to Text Converter</strong><span>Extract text from PNG images and screenshots, with paste support.</span></a></div></section>
+<section class="faq"><h2>Frequently Asked Questions</h2><details><summary>How do I convert PNG to JPG online for free?</summary><p>Add your PNG files to the box above, choose a quality and background color, press Convert to JPG, then download. Up to 10 images at a time, no sign-up, and nothing is uploaded.</p></details><details><summary>What happens to transparent parts of my PNG?</summary><p>JPG cannot store transparency, so transparent areas are filled with the background color you pick - white by default. Choose a color that matches where the image will be used.</p></details><details><summary>What quality setting should I use?</summary><p>92% is a good default for photos. For email or uploads with size limits, try 75-85%. Below about 60% you will start to see visible compression artifacts.</p></details><details><summary>Will text in my PNG stay sharp as JPG?</summary><p>Mostly, at high quality, but JPG can add slight blur around sharp letters. For screenshots you plan to read or OCR, keep the PNG or use quality 95%+.</p></details><details><summary>Is my PNG uploaded anywhere?</summary><p>No. Conversion happens locally in your browser; your files never leave your device.</p></details></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot">
+<div><strong>PixText</strong><p class="small">Free online tools to convert images and PDFs into editable text, and images between JPG, PNG and WebP formats. Your files are processed in your own browser and are never uploaded to a server.</p></div>
+<nav aria-label="Site pages"><a href="../image-converter/">Image Converter</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../disclaimer/">Disclaimer</a></nav>
+</div>
+<p class="small">&copy; <span id="year">2026</span> PixText. All rights reserved.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script src="../assets/convert.js" defer></script>
+</body>
+</html>
